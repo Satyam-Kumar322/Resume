@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Satyam Kumar | Backend Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#0f172a;
+      color:white;
+      line-height:1.6;
+    }
+
+    a{
+      text-decoration:none;
+      color:inherit;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    /* NAVBAR */
+
+    nav{
+      position:fixed;
+      width:100%;
+      top:0;
+      z-index:1000;
+      background:rgba(15,23,42,0.95);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+
+    .nav-content{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 0;
+    }
+
+    .logo{
+      font-size:1.5rem;
+      font-weight:700;
+      color:#38bdf8;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:25px;
+    }
+
+    .nav-links a{
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:#38bdf8;
+    }
+
+    /* HERO */
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      padding-top:100px;
+    }
+
+    .hero-content{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:50px;
+      align-items:center;
+    }
+
+    .hero-text h1{
+      font-size:4rem;
+      margin-bottom:10px;
+    }
+
+    .hero-text h2{
+      color:#38bdf8;
+      margin-bottom:20px;
+      font-size:1.8rem;
+    }
+
+    .hero-text p{
+      color:#cbd5e1;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 28px;
+      background:#38bdf8;
+      color:#0f172a;
+      border-radius:8px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:translateY(-3px);
+      background:#0ea5e9;
+    }
+
+    .hero-card{
+      background:#1e293b;
+      padding:40px;
+      border-radius:20px;
+      border:1px solid rgba(255,255,255,0.1);
+      box-shadow:0 0 30px rgba(0,0,0,0.4);
+    }
+
+    .hero-card h3{
+      margin-bottom:20px;
+      color:#38bdf8;
+    }
+
+    .info{
+      margin-bottom:15px;
+    }
+
+    /* SECTION */
+
+    section{
+      padding:80px 0;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:2.5rem;
+      margin-bottom:50px;
+      color:#38bdf8;
+    }
+
+    /* CARDS */
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:25px;
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      border-color:#38bdf8;
+    }
+
+    .card h3{
+      margin-bottom:10px;
+      color:#38bdf8;
+    }
+
+    .skills{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      justify-content:center;
+    }
+
+    .skill{
+      background:#1e293b;
+      padding:12px 20px;
+      border-radius:30px;
+      border:1px solid rgba(255,255,255,0.08);
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      border-top:1px solid rgba(255,255,255,0.1);
+      color:#94a3b8;
+    }
+
+    @media(max-width:768px){
+
+      .hero-content{
+        grid-template-columns:1fr;
+      }
+
+      .hero-text h1{
+        font-size:2.8rem;
+      }
+
+      .nav-links{
+        gap:15px;
+        font-size:0.9rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+    <div class="container nav-content">
+      <div class="logo">Satyam Kumar</div>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero" id="about">
+    <div class="container hero-content">
+
+      <div class="hero-text">
+        <h1>Satyam Kumar</h1>
+        <h2>Backend Developer | Java & Spring Boot</h2>
+
+        <p>
+          I am a Java backend developer specializing in scalable,
+          secure microservices using Spring Boot ecosystem.
+          Passionate about backend architecture, REST APIs,
+          DevOps, distributed systems and real-time applications.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+      </div>
+
+      <div class="hero-card">
+        <h3>Quick Info</h3>
+
+        <div class="info">
+          📍 Jamshedpur, Jharkhand
+        </div>
+
+        <div class="info">
+          📧 satyamkumarjsradp@gmail.com
+        </div>
+
+        <div class="info">
+          📱 +91-91534555281
+        </div>
+
+        <div class="info">
+          🎓 B.Tech CSE (2023–2027)
+        </div>
+
+        <div class="info">
+          💻 Java | Spring Boot | Docker
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+
+  <section id="projects">
+    <div class="container">
+
+      <h2 class="section-title">Projects</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>SIH 2024: eDNA-based Species Identification</h3>
+
+          <p>
+            Developed backend microservices for biodiversity
+            monitoring and conservation using Spring Boot.
+            Integrated machine learning models for real-time
+            taxonomic classification and designed scalable APIs.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>ANONET: Peer-to-Peer File Transfer</h3>
+
+          <p>
+            Built a decentralized encrypted file-sharing platform
+            with AES-256-GCM encryption, ECDH key exchange,
+            NAT traversal, onion routing and GUI application.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+
+  <section id="skills">
+    <div class="container">
+
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skills">
+
+        <div class="skill">Java</div>
+        <div class="skill">Spring Boot</div>
+        <div class="skill">Python</div>
+        <div class="skill">SQL</div>
+        <div class="skill">Docker</div>
+        <div class="skill">Git</div>
+        <div class="skill">Postman</div>
+        <div class="skill">Ubuntu</div>
+        <div class="skill">Firebase</div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+
+  <section id="education">
+    <div class="container">
+
+      <h2 class="section-title">Education</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>B.Tech in Computer Science</h3>
+          <p>Silicon Institute of Technology Sambalpur</p>
+          <p>2023 – 2027</p>
+          <p>CGPA: 8.13 / 10</p>
+        </div>
+
+        <div class="card">
+          <h3>Intermediate Science</h3>
+          <p>Jamshedpur Cooperative College</p>
+          <p>2021 – 2023</p>
+          <p>Score: 76.8%</p>
+        </div>
+
+        <div class="card">
+          <h3>Matriculation</h3>
+          <p>Chinmaya Vidyalaya South Park</p>
+          <p>2009 – 2021</p>
+          <p>Score: 73.4%</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LEADERSHIP -->
+
+  <section>
+    <div class="container">
+
+      <h2 class="section-title">Leadership & Activities</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>Technical Leadership</h3>
+
+          <p>
+            Conducted coding workshops and mentored 100+
+            students. Organized hackathons, coding competitions,
+            debugging contests and technical events.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Sports Secretary</h3>
+
+          <p>
+            Managed sports activities and events while developing
+            team coordination and leadership skills.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+
+  <section id="contact">
+    <div class="container">
+
+      <h2 class="section-title">Contact</h2>
+
+      <div class="card" style="text-align:center; max-width:700px; margin:auto;">
+
+        <p>Email: satyamkumarjsradp@gmail.com</p>
+        <p>Phone: +91-91534555281</p>
+
+        <br>
+
+        <a class="btn" href="https://github.com/" target="_blank">
+          GitHub
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    © 2026 Satyam Kumar | Backend Developer Portfolio
+  </footer>
+
+</body>
+</html>
